@@ -1,0 +1,17 @@
+#painel {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+}
+
+.mesa {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.livre { background: green; }
+.ocupada { background: red; }
